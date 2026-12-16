@@ -1,0 +1,20 @@
+{
+  "name": "owncloud",
+  "package": "pyocclient",
+  "version": "1.0.0",
+  "title": "مكتبة owncloud للغة APL",
+  "description": "مكتبة owncloud للغة APL. كلمات عربية للغة APL تلف حزمة owncloud.",
+  "entry": "owncloud_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyocclient"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "owncloud"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-owncloud"
+}
